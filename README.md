@@ -19,7 +19,7 @@ The objective is to implement a **modular architecture** reproducing a complete 
 
 A Python virtual environment was used to isolate project dependencies.
 
-## Quant A — Single Asset Analysis
+## Quant A : Single Asset Analysis
 
 The **Quant A** module is dedicated to the analysis of a single financial asset (Apple – AAPL).
 
@@ -40,7 +40,7 @@ The **Quant A** module is dedicated to the analysis of a single financial asset 
 
 ---
 
-## Quant B — Multi-Asset Portfolio Analysis
+## Quant B - Multi-Asset Portfolio Analysis
 
 The **Quant B** module extends the analysis to a portfolio composed of multiple assets.
 
